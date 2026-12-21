@@ -8,4 +8,5 @@ dist
 public/C-McGregory-Resume.pdf
 
 
-config.bat
+
+.env
